@@ -3,421 +3,505 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Join us in celebrating the wedding of James and Akaknksha on 21st August 2027 at Cragwood Hotel">
-    <meta name="keywords" content="wedding, James, Akaknksha, wedding website, RSVP">
-    <meta name="author" content="James and Akaknksha">
-    <title>James & Akaknksha | 21st August 2027</title>
+    <meta name="description" content="Join us in celebrating the wedding of James and Akanksha on 21st August 2027 at Cragwood Hotel, Lake District.">
+    <meta name="author" content="James and Akanksha">
+    <meta property="og:title" content="James &amp; Akanksha | 21st August 2027">
+    <meta property="og:description" content="Join us in celebrating our wedding at Cragwood Hotel, Lake District.">
+    <meta property="og:type" content="website">
+    <!-- When the live URL is known, add og:url and og:image (must be absolute), e.g.:
+    <meta property="og:url" content="https://YOUR-DOMAIN/">
+    <meta property="og:image" content="https://YOUR-DOMAIN/Photos/ja-lago.jpg"> -->
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231E3328'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-style='italic' font-size='26' fill='%23F5F2EA' text-anchor='middle'%3EJ%26amp;A%3C/text%3E%3C/svg%3E">
+    <title>James &amp; Akanksha | 21st August 2027</title>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
-
-    <!-- Stylesheet -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Great+Vibes&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation -->
+
     <nav id="navbar" aria-label="Main navigation">
         <div class="nav-container">
-            <div class="nav-logo">J & A</div>
-            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu">
+            <ul class="nav-menu nav-left" role="list">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#details">Details</a></li>
                 <li><a href="#rsvp">RSVP</a></li>
-                <li><a href="#party">Wedding Party</a></li>
-                <li><a href="#travel">Travel</a></li>
+            </ul>
+            <a href="#home" class="nav-monogram" aria-label="James and Akanksha — return to top">J &amp; A</a>
+            <ul class="nav-menu nav-right" role="list">
+                <li><a href="#travel-accommodation">Travel and Accommodation</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-mobile">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="nav-mobile" id="nav-mobile">
+            <ul role="list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#details">Details</a></li>
+                <li><a href="#rsvp">RSVP</a></li>
+                <li><a href="#travel-accommodation">Travel and Accommodation</a></li>
                 <li><a href="#faq">FAQ</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-            <h1 class="hero-title fade-in">James & Akaknksha</h1>
-            <p class="hero-date fade-in">21st August 2027</p>
-            <p class="hero-venue fade-in">Cragwood Hotel</p>
-            <div class="countdown fade-in">
-                <div class="countdown-item">
-                    <span class="countdown-value" id="days">000</span>
-                    <span class="countdown-label">Days</span>
-                </div>
-                <div class="countdown-item">
-                    <span class="countdown-value" id="hours">00</span>
-                    <span class="countdown-label">Hours</span>
-                </div>
-                <div class="countdown-item">
-                    <span class="countdown-value" id="minutes">00</span>
-                    <span class="countdown-label">Minutes</span>
-                </div>
-                <div class="countdown-item">
-                    <span class="countdown-value" id="seconds">00</span>
-                    <span class="countdown-label">Seconds</span>
-                </div>
-            </div>
-        </div>
-    </section>
+    <main>
 
-    <!-- Event Details Section -->
-    <section id="details" class="details section section-alt">
-        <div class="container">
-            <h2 class="section-title scroll-fade">Event Details</h2>
-
-            <div class="details-grid">
-                <div class="detail-card scroll-fade">
-                    <div class="detail-icon">💒</div>
-                    <h3>Ceremony</h3>
-                    <p class="detail-time">Time: To be confirmed</p>
-                    <p class="detail-location">Cragwood Hotel<br>Ecclerigg, Windermere<br>Cumbria, LA23 1LQ</p>
-                    <div class="map-placeholder">
-                        <p>📍 Map will be embedded here</p>
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="hero-overlay" aria-hidden="true"></div>
+            <div class="hero-content">
+                <p class="hero-eyebrow fade-in">Join us for the wedding of</p>
+                <h1 class="hero-names fade-in">James &amp; Akanksha</h1>
+                <div class="hero-rule fade-in" aria-hidden="true"></div>
+                <div class="countdown fade-in" aria-label="Countdown to wedding day">
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="days">000</span>
+                        <span class="countdown-label">Days</span>
+                    </div>
+                    <div class="countdown-sep" aria-hidden="true"></div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="hours">00</span>
+                        <span class="countdown-label">Hours</span>
+                    </div>
+                    <div class="countdown-sep" aria-hidden="true"></div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="minutes">00</span>
+                        <span class="countdown-label">Minutes</span>
+                    </div>
+                    <div class="countdown-sep" aria-hidden="true"></div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="seconds">00</span>
+                        <span class="countdown-label">Seconds</span>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <div class="detail-card scroll-fade">
-                    <div class="detail-icon">🥂</div>
-                    <h3>Reception</h3>
-                    <p class="detail-time">Time: To be confirmed</p>
-                    <p class="detail-location">Cragwood Hotel<br>Ecclerigg, Windermere<br>Cumbria, LA23 1LQ</p>
-                    <p class="detail-note">Drinks reception followed by dinner and dancing</p>
+        <!-- Date Banner -->
+        <section class="date-banner" aria-label="Wedding date and venue">
+            <p class="date-large scroll-fade">21st August 2027</p>
+            <p class="date-venue scroll-fade">Cragwood Hotel &middot; Lake District</p>
+        </section>
+
+        <!-- Our Story -->
+        <section class="story section section-dark">
+            <div class="story-grid">
+                <div class="story-image-wrap scroll-fade">
+                    <div class="story-accent" aria-hidden="true"></div>
+                    <img src="Photos/ja-engaged.jpg" width="1084" height="1194" loading="lazy" alt="James and Akanksha showing their engagement ring at sunset">
                 </div>
-
-                <div class="detail-card scroll-fade">
-                    <div class="detail-icon">🏨</div>
-                    <h3>Accommodation</h3>
-                    <p>We have reserved a block of rooms at Cragwood Hotel for our guests. Please mention our wedding when booking.</p>
-                    <p class="detail-note">Booking code will be provided closer to the date</p>
+                <div class="story-text scroll-fade">
+                    <p class="section-eyebrow">James &amp; Akanksha</p>
+                    <h2 class="story-heading">Our Story</h2>
+                    <p>We met in the winter of 2020 here in the Lake District. Our first date was a pandemic walk around Wastwater, and many of our favourite
+                        memories were made in this beautiful place, so it was an easy decision to get married here, with all of you.
+                    </p>
+                    <p>We hope you enjoy the surroundings as much as we do, and we cannot wait to see you there.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- RSVP Section -->
-    <section id="rsvp" class="rsvp section">
-        <div class="container">
-            <h2 class="section-title scroll-fade">RSVP</h2>
-            <p class="rsvp-intro scroll-fade">We can't wait to celebrate with you! Please let us know if you can join us.</p>
-
-            <form id="rsvp-form" class="rsvp-form scroll-fade" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-                <div class="form-group">
-                    <label for="guest-name">Guest Name(s) *</label>
-                    <input type="text" id="guest-name" name="guest-name" required aria-required="true">
+        <!-- Event Details -->
+        <section id="details" class="details section">
+            <div class="container">
+                <p class="section-eyebrow text-center scroll-fade">The Day</p>
+                <h2 class="section-title scroll-fade">Event Details</h2>
+                <div class="details-grid">
+                    <div class="detail-card scroll-fade">
+                        <h3>Ceremony</h3>
+                        <p class="detail-time">Time: 13:30</p>
+                        <p class="detail-location">Cragwood Country House  Hotel<br>Windermere<br>Cumbria, LA23 1LQ</p>
+                    </div>
+                    <div class="detail-card scroll-fade">
+                        <h3>Reception</h3>
+                        <p class="detail-time">Time: 15:30</p>
+                        <p class="detail-location">Cragwood Country House  Hotel<br>Windermere<br>Cumbria, LA23 1LQ</p>
+                        <p class="detail-note">Drinks reception followed by wedding breakfast and evening celebration</p>
+                    </div>
+                    <div class="detail-card scroll-fade">
+                        <h3>Accommodation</h3>
+                        <p>We have reserved a block of rooms at Cragwood Hotel for the wedding night, booked directly through us.
+                            See <a href="#stay" class="text-link">Where to Stay</a> for availability and other options nearby.</p>
+                    </div>
                 </div>
-
-                <div class="form-group">
-                    <label for="email">Email Address *</label>
-                    <input type="email" id="email" name="email" required aria-required="true">
+                <div class="venue-map scroll-fade">
+                    <!-- Marker is placed at Cragwood's coordinates (54.39776, -2.94016) -->
+                    <iframe
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=-2.990%2C54.380%2C-2.890%2C54.415&amp;layer=mapnik&amp;marker=54.39776%2C-2.94016"
+                        title="Map with a marker showing Cragwood Hotel, the wedding venue"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen></iframe>
+                    <a class="btn-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cragwood+Country+House+Hotel,+Windermere+LA23+1LQ" target="_blank" rel="noopener">Get directions</a>
+                    <a class="btn-link" href="https://www.openstreetmap.org/?mlat=54.39776&amp;mlon=-2.94016#map=15/54.39776/-2.94016" target="_blank" rel="noopener">View larger map</a>
                 </div>
+            </div>
+        </section>
 
-                <div class="form-row">
+        <!-- RSVP -->
+        <section id="rsvp" class="rsvp section section-dark">
+            <div class="container">
+                <p class="section-eyebrow text-center scroll-fade">You're Invited</p>
+                <h2 class="section-title scroll-fade">RSVP</h2>
+                <p class="rsvp-intro scroll-fade">Please let us know if you can join us by <strong>1st July 2027</strong>.</p>
+
+                <form id="rsvp-form" class="rsvp-form scroll-fade" action="https://formspree.io/f/mljnoyqg" method="POST" novalidate>
+                    <input type="hidden" name="_subject" value="Wedding RSVP">
+                    <!-- Honeypot: hidden from people, bots fill it in and Formspree discards the submission -->
+                    <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
                     <div class="form-group">
-                        <label for="attendance">Will you attend? *</label>
-                        <select id="attendance" name="attendance" required aria-required="true">
-                            <option value="">Please select</option>
-                            <option value="yes">Joyfully accepts</option>
-                            <option value="no">Regretfully declines</option>
-                        </select>
+                        <label for="guest-name">Guest Name(s) *</label>
+                        <input type="text" id="guest-name" name="guest-name" required aria-required="true" autocomplete="name">
                     </div>
-
                     <div class="form-group">
-                        <label for="guest-count">Number of Guests *</label>
-                        <input type="number" id="guest-count" name="guest-count" min="1" max="10" required aria-required="true">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required aria-required="true" autocomplete="email">
                     </div>
-                </div>
-
-                <div class="form-group">
-                    <label for="meal-preference">Meal Preference *</label>
-                    <select id="meal-preference" name="meal-preference" required aria-required="true">
-                        <option value="">Please select</option>
-                        <option value="chicken">Roasted Chicken</option>
-                        <option value="beef">Beef Wellington</option>
-                        <option value="fish">Pan-Seared Salmon</option>
-                        <option value="vegetarian">Vegetarian Option</option>
-                        <option value="vegan">Vegan Option</option>
-                    </select>
-                </div>
-
-                <div class="form-group">
-                    <label for="dietary">Dietary Restrictions or Allergies</label>
-                    <textarea id="dietary" name="dietary" rows="3" placeholder="Please let us know of any dietary requirements"></textarea>
-                </div>
-
-                <div class="form-group">
-                    <label for="song-request">Song Request</label>
-                    <input type="text" id="song-request" name="song-request" placeholder="Your favourite song to dance to">
-                </div>
-
-                <div class="form-group">
-                    <label for="comments">Additional Comments</label>
-                    <textarea id="comments" name="comments" rows="4" placeholder="Any special requests or messages for us?"></textarea>
-                </div>
-
-                <button type="submit" class="btn-submit">Send RSVP</button>
-            </form>
-
-            <div id="form-message" class="form-message" role="alert" aria-live="polite"></div>
-        </div>
-    </section>
-
-    <!-- Wedding Party Section -->
-    <section id="party" class="wedding-party section">
-        <div class="container">
-            <h2 class="section-title scroll-fade">Our Wedding Party</h2>
-
-            <div class="party-section">
-                <h3 class="party-subtitle scroll-fade">Bridesmaids</h3>
-                <div class="party-grid">
-                    <div class="party-member scroll-fade">
-                        <div class="party-photo">
-                            <img src="https://via.placeholder.com/300x300/E6E6FA/4A4A4A?text=Bridesmaid+1" alt="Bridesmaid 1">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="attendance">Attending? *</label>
+                            <select id="attendance" name="attendance" required aria-required="true">
+                                <option value="">Please select</option>
+                                <option value="yes">Yes, duh</option>
+                                <option value="no">No :(</option>
+                            </select>
                         </div>
-                        <h4>Sarah Johnson</h4>
-                        <p class="party-role">Maid of Honour</p>
-                    </div>
-                    <div class="party-member scroll-fade">
-                        <div class="party-photo">
-                            <img src="https://via.placeholder.com/300x300/FFE5B4/4A4A4A?text=Bridesmaid+2" alt="Bridesmaid 2">
+                        <div class="form-group">
+                            <label for="guest-count">Number in Your Party (incl. you) *</label>
+                            <input type="number" id="guest-count" name="guest-count" min="1" max="10" aria-required="true">
                         </div>
-                        <h4>Emma Williams</h4>
-                        <p class="party-role">Bridesmaid</p>
                     </div>
-                    <div class="party-member scroll-fade">
-                        <div class="party-photo">
-                            <img src="https://via.placeholder.com/300x300/F0FFF0/4A4A4A?text=Bridesmaid+3" alt="Bridesmaid 3">
-                        </div>
-                        <h4>Olivia Brown</h4>
-                        <p class="party-role">Bridesmaid</p>
+                    <div class="form-group">
+                        <label for="dietary">Dietary Restrictions or Allergies</label>
+                        <textarea id="dietary" name="dietary" rows="2" placeholder="Please let us know of any dietary requirements, and who they apply to"></textarea>
                     </div>
-                    <div class="party-member scroll-fade">
-                        <div class="party-photo">
-                            <img src="https://via.placeholder.com/300x300/E6E6FA/4A4A4A?text=Bridesmaid+4" alt="Bridesmaid 4">
-                        </div>
-                        <h4>Sophia Davis</h4>
-                        <p class="party-role">Bridesmaid</p>
+                    <div class="form-group">
+                        <label for="song-request">Song Request</label>
+                        <input type="text" id="song-request" name="song-request"
                     </div>
-                </div>
+                    <div class="form-group">
+                        <label for="comments">Additional Comments</label>
+                        <textarea id="comments" name="comments" rows="3" placeholder="Any other comments/questions?"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send RSVP</button>
+                </form>
+                <div id="form-message" class="form-message" role="status" aria-live="polite"></div>
             </div>
+        </section>
 
-            <div class="party-section">
-                <h3 class="party-subtitle scroll-fade">Groomsmen</h3>
-                <div class="party-grid">
-                    <div class="party-member scroll-fade">
-                        <div class="party-photo">
-                            <img src="https://via.placeholder.com/300x300/B76E79/FFFFFF?text=Groomsman+1" alt="Groomsman 1">
-                        </div>
-                        <h4>Michael Smith</h4>
-                        <p class="party-role">Best Man</p>
-                    </div>
-                    <div class="party-member scroll-fade">
-                        <div class="party-photo">
-                            <img src="https://via.placeholder.com/300x300/E6E6FA/4A4A4A?text=Groomsman+2" alt="Groomsman 2">
-                        </div>
-                        <h4>David Wilson</h4>
-                        <p class="party-role">Groomsman</p>
-                    </div>
-                    <div class="party-member scroll-fade">
-                        <div class="party-photo">
-                            <img src="https://via.placeholder.com/300x300/FFE5B4/4A4A4A?text=Groomsman+3" alt="Groomsman 3">
-                        </div>
-                        <h4>James Taylor</h4>
-                        <p class="party-role">Groomsman</p>
-                    </div>
-                    <div class="party-member scroll-fade">
-                        <div class="party-photo">
-                            <img src="https://via.placeholder.com/300x300/F0FFF0/4A4A4A?text=Groomsman+4" alt="Groomsman 4">
-                        </div>
-                        <h4>Thomas Anderson</h4>
-                        <p class="party-role">Groomsman</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- Travel -->
+        <section id="travel-accommodation" class="travel section">
+            <div class="container">
+                <p class="section-eyebrow text-center scroll-fade">Getting Here</p>
+                <h2 class="section-title scroll-fade">Travel &amp; Accommodation</h2>
+                <div class="travel-content">
+                    <div class="travel-section scroll-fade" id="stay">
+                        <h3>Where to Stay</h3>
 
-    <!-- Travel & Accommodations Section -->
-    <section id="travel" class="travel section section-alt">
-        <div class="container">
-            <h2 class="section-title scroll-fade">Travel & Accommodations</h2>
-
-            <div class="travel-content">
-                <div class="travel-section scroll-fade">
-                    <h3>🏨 Where to Stay</h3>
-                    <div class="hotel-list">
-                        <div class="hotel-item">
+                        <!-- Cragwood room block: booked through us, not the hotel -->
+                        <div class="cragwood-booking">
+                            <p class="section-eyebrow">Stay at the venue</p>
                             <h4>Cragwood Hotel</h4>
-                            <p>Our venue hotel with special rates for wedding guests</p>
-                            <p><strong>Distance:</strong> On-site</p>
-                            <a href="#" class="btn-link">View Website</a>
+                            <p>We have reserved a block of rooms at Cragwood for the night of the wedding. These are booked directly
+                                through us rather than with the hotel, so please get in touch with us (or mention it in the comments box
+                                on your RSVP) if you would like one. Rooms are allocated on a first-come, first-served basis, and we may
+                                also be able to help with the night before.</p>
+                            <p class="contact-line" data-contact-if="email phone" hidden>
+                                <span data-contact-if="email" hidden>Email <span data-contact="email"></span></span>
+                                <span data-contact-if="phone" hidden>Call or text <span data-contact="phone"></span></span>
+                            </p>
+                            <p class="rooms-remaining">
+                                <!-- UPDATE THIS NUMBER as rooms are booked. Set to 0 to show "Fully booked". -->
+                                <span class="rooms-count" id="cragwood-rooms">10</span>
+                                <span class="rooms-label" id="cragwood-rooms-label">rooms remaining for the wedding night</span>
+                            </p>
                         </div>
-                        <div class="hotel-item">
-                            <h4>The Windermere Hotel</h4>
-                            <p>Luxury hotel with beautiful lake views</p>
-                            <p><strong>Distance:</strong> 2 miles from venue</p>
-                            <a href="#" class="btn-link">View Website</a>
+
+                        <h4 class="stay-subheading">Other places nearby</h4>
+                        <div class="stay-table-wrap">
+                            <table class="stay-table">
+                                <thead>
+                                    <tr>
+                                        <th scope="col">Where</th>
+                                        <th scope="col">Distance (approx.)</th>
+                                        <th scope="col">Price guide</th>
+                                        <th scope="col">Links</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <th scope="row">Merewood Country House Hotel <small>Ecclerigg</small></th>
+                                        <td data-label="Distance">0.3 miles, walkable</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 3 out of 4"><span class="price-on">£££</span><span class="price-off">£</span></span></td>
+                                        <td class="stay-links"><a href="https://www.lakedistrictcountryhotels.co.uk/merewood-hotel/" target="_blank" rel="noopener">Website</a><a href="https://www.booking.com/hotel/gb/merewood-country-house.en-gb.html" target="_blank" rel="noopener">Booking.com</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Briery Wood Country House Hotel <small>Ecclerigg</small></th>
+                                        <td data-label="Distance">0.5 miles, walkable</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 2 out of 4"><span class="price-on">££</span><span class="price-off">££</span></span></td>
+                                        <td class="stay-links"><a href="https://www.lakedistrictcountryhotels.co.uk/briery-wood-hotel/" target="_blank" rel="noopener">Website</a><a href="https://www.booking.com/hotel/gb/briery-wood.en-gb.html" target="_blank" rel="noopener">Booking.com</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Low Wood Bay Resort &amp; Spa <small>Windermere lakeshore</small></th>
+                                        <td data-label="Distance">1 mile</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 3 out of 4"><span class="price-on">£££</span><span class="price-off">£</span></span></td>
+                                        <td class="stay-links"><a href="https://englishlakes.co.uk/hotels/low-wood-bay/" target="_blank" rel="noopener">Website</a><a href="https://www.booking.com/hotel/gb/low-wood.en-gb.html" target="_blank" rel="noopener">Booking.com</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Langdale Chase <small>Windermere lakeshore</small></th>
+                                        <td data-label="Distance">1 mile</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 4 out of 4"><span class="price-on">££££</span></span></td>
+                                        <td class="stay-links"><a href="https://www.langdalechase.co.uk/" target="_blank" rel="noopener">Website</a><a href="https://www.booking.com/hotel/gb/langdale-chase.en-gb.html" target="_blank" rel="noopener">Booking.com</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Holbeck Ghyll <small>Above Windermere</small></th>
+                                        <td data-label="Distance">1.5 miles</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 4 out of 4"><span class="price-on">££££</span></span></td>
+                                        <td class="stay-links"><a href="https://www.holbeckghyll.com/" target="_blank" rel="noopener">Website</a><a href="https://www.booking.com/hotel/gb/holbeck-ghyll-country-house.en-gb.html" target="_blank" rel="noopener">Booking.com</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Lynwood Guest House <small>Windermere</small></th>
+                                        <td data-label="Distance">2 miles</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 2 out of 4"><span class="price-on">££</span><span class="price-off">££</span></span></td>
+                                        <td class="stay-links"><a href="https://lynwood-guest-house.co.uk/" target="_blank" rel="noopener">Website</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Rum Doodle <small>Windermere</small></th>
+                                        <td data-label="Distance">2 miles</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 2 out of 4"><span class="price-on">££</span><span class="price-off">££</span></span></td>
+                                        <td class="stay-links"><a href="https://www.rumdoodlewindermere.com/" target="_blank" rel="noopener">Website</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">The Waterhead Inn <small>Ambleside</small></th>
+                                        <td data-label="Distance">2.5 miles</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 2 out of 4"><span class="price-on">££</span><span class="price-off">££</span></span></td>
+                                        <td class="stay-links"><a href="https://www.inncollectiongroup.com/waterhead-inn/" target="_blank" rel="noopener">Website</a><a href="https://www.booking.com/hotel/gb/waterhead.en-gb.html" target="_blank" rel="noopener">Booking.com</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">The Wateredge Inn <small>Ambleside</small></th>
+                                        <td data-label="Distance">2.5 miles</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 2 out of 4"><span class="price-on">££</span><span class="price-off">££</span></span></td>
+                                        <td class="stay-links"><a href="https://www.inncollectiongroup.com/wateredge-inn/" target="_blank" rel="noopener">Website</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">YHA Ambleside <small>Ambleside</small></th>
+                                        <td data-label="Distance">2.5 miles</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 1 out of 4"><span class="price-on">£</span><span class="price-off">£££</span></span></td>
+                                        <td class="stay-links"><a href="https://www.yha.org.uk/hostel/yha-ambleside" target="_blank" rel="noopener">Website</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Rothay Manor <small>Ambleside</small></th>
+                                        <td data-label="Distance">3 miles</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 3 out of 4"><span class="price-on">£££</span><span class="price-off">£</span></span></td>
+                                        <td class="stay-links"><a href="https://www.rothaymanor.co.uk/" target="_blank" rel="noopener">Website</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">The Temperance Inn <small>Ambleside</small></th>
+                                        <td data-label="Distance">3 miles</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 2 out of 4"><span class="price-on">££</span><span class="price-off">££</span></span></td>
+                                        <td class="stay-links"><a href="https://www.inncollectiongroup.com/temperance-inn/" target="_blank" rel="noopener">Website</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">Rothay Garth <small>Ambleside</small></th>
+                                        <td data-label="Distance">3 miles</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 2 out of 4"><span class="price-on">££</span><span class="price-off">££</span></span></td>
+                                        <td class="stay-links"><a href="https://rothay-garth.co.uk/" target="_blank" rel="noopener">Website</a></td>
+                                    </tr>
+                                    <tr>
+                                        <th scope="row">The Westbourne <small>Bowness-on-Windermere</small></th>
+                                        <td data-label="Distance">3.5 miles</td>
+                                        <td data-label="Price"><span class="price" role="img" aria-label="Price guide 2 out of 4"><span class="price-on">££</span><span class="price-off">££</span></span></td>
+                                        <td class="stay-links"><a href="https://www.booking.com/hotel/gb/the-westbourne-bowness-on-windermere.en-gb.html" target="_blank" rel="noopener">Booking.com</a></td>
+                                    </tr>
+                                </tbody>
+                            </table>
                         </div>
-                        <div class="hotel-item">
-                            <h4>Lake District Inn</h4>
-                            <p>Cosy inn with traditional charm</p>
-                            <p><strong>Distance:</strong> 3 miles from venue</p>
-                            <a href="#" class="btn-link">View Website</a>
-                        </div>
-                        <div class="hotel-item">
-                            <h4>Riverside Lodge</h4>
-                            <p>Modern accommodation with scenic surroundings</p>
-                            <p><strong>Distance:</strong> 4 miles from venue</p>
-                            <a href="#" class="btn-link">View Website</a>
-                        </div>
+                        <p class="stay-note">Price guide is approximate, for a double room per night in August:
+                            £ under £100 &middot; ££ £100–175 &middot; £££ £175–275 &middot; ££££ over £275.
+                            August is peak season in the Lakes, so we recommend booking early.</p>
+                        <p class="stay-note">Prefer a cottage or apartment?
+                            <a class="btn-link" href="https://www.airbnb.co.uk/s/Bowness~on~Windermere--United-Kingdom/homes?checkin=2027-08-21&amp;checkout=2027-08-22" target="_blank" rel="noopener">Search Airbnb in Bowness</a></p>
                     </div>
-                </div>
+                    <div class="travel-section scroll-fade">
+                        <h3>Getting There</h3>
+                        <p><strong>By Car:</strong> Cragwood Hotel is accessible from the M6 motorway (leave at junction 36 and follow the A590/A591 towards Windermere).
+                            Unless you know what you are doing, do not go over Hardknott Pass. Free parking is available at the venue. It is summer in the Lakes, so the roads will be very busy!</p>
+                        <p><strong>By Train:</strong> The nearest station is Windermere, approximately 2 miles away, and taxis are available to connect you to the venue.
+                            Most journeys from the main line change at Oxenholme Lake District for the short branch line to Windermere.</p>
+                    </div>
+                    <div class="travel-section scroll-fade">
+                        <h3>Things to Do</h3>
+                        <p>Below is a list of some of the best things to do in the local area, if you are around for a few days.</p>
 
-                <div class="travel-section scroll-fade">
-                    <h3>✈️ Getting There</h3>
-                    <p><strong>By Car:</strong> Cragwood Hotel is easily accessible from the M6 motorway. Free parking is available at the venue.</p>
-                    <p><strong>By Train:</strong> The nearest train station is Windermere Station, approximately 3 miles from the venue. Taxis are readily available.</p>
-                    <p><strong>By Air:</strong> The closest airports are Manchester Airport (90 miles) and Liverpool John Lennon Airport (85 miles).</p>
-                </div>
+                        <details class="things-group">
+                        <summary class="things-subheading">Sights &amp; Activities<span class="things-icon" aria-hidden="true">+</span></summary>
+                        <ul class="attractions-list">
+                            <li><a href="https://www.brockhole.co.uk/" target="_blank" rel="noopener">Brockhole on Windermere</a>
+                                <span class="things-place">Right next door to Cragwood</span>
+                                The Lake District's visitor centre, with a lakeshore garden and a café, plus treetop nets and the
+                                <a href="https://www.zipworld.co.uk/locations/windermere" target="_blank" rel="noopener">Zip World Treetop Trek</a>.</li>
+                            <li><a href="https://www.windermere-lakecruises.co.uk/" target="_blank" rel="noopener">Windermere Lake Cruises</a>
+                                <span class="things-place">Ambleside, Brockhole, Bowness &amp; Lakeside</span>
+                                Windermere is the largest lake in England. Boat trips up and down the lake are available from the Brockhole jetty, next to the venue, or from Ambleside and Bowness.</li>
+                            <li><a href="https://www.nationaltrust.org.uk/visit/lake-district/hill-top" target="_blank" rel="noopener">Hill Top</a>
+                                <span class="things-place">Near Sawrey</span>
+                                Beatrix Potter's farmhouse! You will need to book in advance.</li>
+                            <li><a href="https://worldofbeatrixpotter.com/" target="_blank" rel="noopener">The World of Beatrix Potter</a>
+                                <span class="things-place">Bowness</span>
+                                The world of Beatrix Potter is an interactive museum, filled with exhibits and activities.</li>
+                            <li><a href="https://lakelandarts.org.uk/windermere-jetty-museum/" target="_blank" rel="noopener">Windermere Jetty Museum</a>
+                                <span class="things-place">Bowness</span>
+                                Historic steamboats and yachts in the lakeside museum.</li>
+                            <li><a href="https://wordsworth.org.uk/" target="_blank" rel="noopener">Wordsworth Grasmere</a> &amp;
+                                <a href="https://wordsworth.org.uk/rydalmount/" target="_blank" rel="noopener">Rydal Mount</a>
+                                <span class="things-place">Grasmere &amp; Rydal</span>
+                                Dove Cottage and Rydal Mount, William Wordsworth's two Lake District homes, are available to visit.</li>
+                            <li><a href="https://www.holehirdgardens.org.uk/" target="_blank" rel="noopener">Holehird Gardens</a>
+                                <span class="things-place">Near Troutbeck</span>
+                                Beautiful and relaxing gardens with views over Windermere.</li>
+                            <li><a href="https://www.grasmeregingerbread.co.uk/" target="_blank" rel="noopener">Grasmere Gingerbread</a>
+                                <span class="things-place">Grasmere</span>
+                                A very famous gingerbread shop, which has been baking the same recipe since 1854. It is very good!</li>
+                            <li>The towns and villages of Ambleside, Grasmere, Hawkshead and Keswick
+                                <span class="things-place">Lovely local towns and villages with plenty to explore.</span></li>
+                        </ul>
+                        </details>
 
-                <div class="travel-section scroll-fade">
-                    <h3>🗺️ Things to Do</h3>
-                    <p>The Lake District offers stunning scenery and plenty of activities for our guests:</p>
-                    <ul class="attractions-list">
-                        <li>Lake Windermere boat cruises</li>
-                        <li>Beatrix Potter's Hill Top House</li>
-                        <li>Hiking trails with breathtaking views</li>
-                        <li>Historic towns of Ambleside and Keswick</li>
-                        <li>Traditional Lake District pubs and restaurants</li>
-                        <li>The World of Beatrix Potter Attraction</li>
-                    </ul>
+                        <details class="things-group">
+                        <summary class="things-subheading">Eat &amp; Drink<span class="things-icon" aria-hidden="true">+</span></summary>
+                        <ul class="attractions-list">
+                            <li><a href="https://www.lenclume.co.uk/" target="_blank" rel="noopener">L'Enclume</a>
+                                <span class="things-place">Cartmel, around 40 minutes' drive</span>
+                                Simon Rogan's three-Michelin-star restaurant, one of the best in the country.</li>
+                            <li><a href="https://www.thesamlinghotel.co.uk/" target="_blank" rel="noopener">The Samling</a>
+                                <span class="things-place">Just up the road from Cragwood</span>
+                                Michelin-starred dining with stunning views over Windermere.</li>
+                            <li><a href="https://www.oldstamphouse.com/" target="_blank" rel="noopener">Old Stamp House</a>
+                                <span class="things-place">Ambleside</span>
+                                Michelin-starred Cumbrian cooking in the building where Wordsworth worked (as Distributor of Stamps).</li>
+                            <li><a href="https://drunkenduckinn.co.uk/" target="_blank" rel="noopener">The Drunken Duck Inn</a> &amp;
+                                <a href="https://www.themortalman.co.uk/" target="_blank" rel="noopener">The Mortal Man</a>
+                                <span class="things-place">Near Hawkshead &amp; Troutbeck</span>
+                                Two classic Lakeland pubs, a little cheaper than the above but just as good.</li>
+                        </ul>
+                        </details>
+
+                        <details class="things-group">
+                        <summary class="things-subheading">Walks<span class="things-icon" aria-hidden="true">+</span></summary>
+                        <ul class="attractions-list">
+                            <li><a href="https://lakedistrict.gov.uk/route/orrest-head/" target="_blank" rel="noopener">Orrest Head</a>
+                                <span class="things-place">Easy &middot; about 1 hour from Windermere station</span>
+                                The walk that made Alfred Wainwright fall in love with the Lakes - a big view for very little effort.</li>
+                            <li><a href="https://www.nationaltrust.org.uk/visit/lake-district/stagshaw-garden-and-ambleside/post-knott-windermere-views-walk" target="_blank" rel="noopener">Post Knott</a>
+                                <span class="things-place">Easy &middot; short walk from Ambleside</span>
+                                A gentle climb to benches overlooking Windermere.</li>
+                            <li><a href="https://www.nationaltrust.org.uk/townend/trails/ambleside-to-troutbeck-and-back-via-wansfell" target="_blank" rel="noopener">Wansfell Pike</a>
+                                <span class="things-place">Moderate to challenging &middot; loop from Ambleside</span>
+                                Over to Troutbeck village and back across Wansfell Pike, with views down the length of Windermere.</li>
+                            <li><a href="https://www.walklakes.co.uk/walk_141.html" target="_blank" rel="noopener">Loughrigg Fell &amp; Loughrigg Terrace</a>
+                                <span class="things-place">Harder &middot; half-day loop from Ambleside</span>
+                                A classic fell walk with views over Rydal Water and Grasmere, passing Rydal Cave on the way back.</li>
+                        </ul>
+                        <p class="stay-note">For more walks, the
+                            <a class="text-link" href="https://www.nationaltrust.org.uk/visit/lake-district/walking" target="_blank" rel="noopener">National Trust's Lake District walks</a>
+                            cover every level.</p>
+                        </details>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- FAQ Section -->
-    <section id="faq" class="faq section">
-        <div class="container">
-            <h2 class="section-title scroll-fade">Frequently Asked Questions</h2>
-
-            <div class="faq-list">
-                <div class="faq-item scroll-fade">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>What is the dress code?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>The dress code is formal/black tie optional. Ladies, we suggest cocktail dresses or formal gowns. Gentlemen, suits or tuxedos are appropriate. Please dress comfortably for the weather in August in the Lake District.</p>
+        <!-- FAQ -->
+        <section id="faq" class="faq section section-dark">
+            <div class="container">
+                <p class="section-eyebrow text-center scroll-fade">Questions</p>
+                <h2 class="section-title scroll-fade">FAQ</h2>
+                <div class="faq-list">
+                    <div class="faq-item scroll-fade">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What is the dress code?</span><span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer"><p>This is a reasonably formal wedding so standard wedding dress is fine, but please dress comfortably for August in the Lake District. Could be hot, but could be wet.</p></div>
                     </div>
-                </div>
-
-                <div class="faq-item scroll-fade">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>Can I bring a plus-one?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Due to venue capacity, we are only able to accommodate guests formally invited on your invitation. If you have received a plus-one, it will be indicated on your invitation.</p>
+                    <div class="faq-item scroll-fade">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can I bring a plus-one?</span><span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer"><p>Unfortunately unless explicitly invited, no, but please ask if you would like to bring someone.</p></div>
                     </div>
-                </div>
-
-                <div class="faq-item scroll-fade">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>Are children welcome?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>We love your little ones, but we've decided to make our wedding an adults-only celebration. We hope this gives you a chance to let your hair down and enjoy the evening!</p>
+                    <div class="faq-item scroll-fade">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Is parking available?</span><span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer"><p>There is plenty of free parking at and around the Hotel.</p></div>
                     </div>
-                </div>
-
-                <div class="faq-item scroll-fade">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>Is parking available?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Yes, there is ample free parking available at Cragwood Hotel. If you plan to have a drink, we encourage you to arrange transportation or book accommodation nearby.</p>
+                    <div class="faq-item scroll-fade">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What time should I arrive?</span><span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer"><p>The ceremony begins at 13:30, so please aim to arrive by 13:10 at the latest.</p></div>
                     </div>
-                </div>
-
-                <div class="faq-item scroll-fade">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>What time should I arrive?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Specific timings will be confirmed closer to the date and included in your formal invitation. Please aim to arrive at least 15-20 minutes before the ceremony begins.</p>
+                    <div class="faq-item scroll-fade">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Will the ceremony be indoors or outdoors?</span><span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer"><p>We are planning an outdoor ceremony, weather permitting, with an indoor backup. We will keep you updated closer to the date.</p></div>
                     </div>
-                </div>
-
-                <div class="faq-item scroll-fade">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>Will the ceremony be indoors or outdoors?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>We are planning an outdoor ceremony, weather permitting, with an indoor backup option. We'll keep you updated closer to the date.</p>
+                    <div class="faq-item scroll-fade">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Can I take photos during the ceremony?</span><span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer"><p>We have a professional photographer capturing all the key moments, so please no photos during the ceremony! Feel free to take photos at the reception though.</p></div>
                     </div>
-                </div>
-
-                <div class="faq-item scroll-fade">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>Can I take photos during the ceremony?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>We have a professional photographer who will capture all the special moments. We kindly ask that you switch your phones to silent mode and enjoy being present during the ceremony. Feel free to take photos during the reception!</p>
+                    <div class="faq-item scroll-fade">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Is there a gift registry?</span><span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer"><p>You really don't need to get us a gift, especially in this economy/considering that there is probably some travel required for you.</p></div>
                     </div>
-                </div>
-
-                <div class="faq-item scroll-fade">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>Is there a gift registry?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Your presence at our wedding is the greatest gift of all! However, if you wish to honour us with a gift, we have set up a registry and honeymoon fund. Details will be shared closer to the date.</p>
+                    <div class="faq-item scroll-fade">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>What if I have dietary requirements?</span><span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer"><p>Please note any dietary restrictions in the RSVP form and we will ensure suitable options are available for you. Please contact us directly for anything particularly severe.</p></div>
                     </div>
-                </div>
-
-                <div class="faq-item scroll-fade">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>What if I have dietary requirements?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Please let us know about any dietary restrictions or allergies in the RSVP form above, and we'll ensure there are suitable options for you.</p>
+                    <div class="faq-item scroll-fade">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>When is the RSVP deadline?</span><span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer"><p>Please RSVP by <strong>1st July 2027</strong>.</p></div>
                     </div>
-                </div>
-
-                <div class="faq-item scroll-fade">
-                    <button class="faq-question" aria-expanded="false">
-                        <span>When is the RSVP deadline?</span>
-                        <span class="faq-icon">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Please RSVP by 1st July 2027 so we can finalise numbers with our caterers. We look forward to hearing from you!</p>
+                    <div class="faq-item scroll-fade" data-contact-if="email phone" hidden>
+                        <button class="faq-question" aria-expanded="false">
+                            <span>Who do I contact with questions?</span><span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer"><p>Please get in touch with us directly about anything at all, including room bookings at Cragwood.
+                            <span data-contact-if="email" hidden>Email us at <span data-contact="email"></span>.</span>
+                            <span data-contact-if="phone" hidden>You can also call or text <span data-contact="phone"></span>.</span></p></div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
+    </main>
+
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2027 James & Akaknksha. All rights reserved.</p>
-            <p>We can't wait to celebrate with you!</p>
+            <p class="footer-monogram" aria-hidden="true">J &amp; A</p>
+            <p>21st August 2027 &middot; Cragwood Hotel</p>
+            <p class="contact-line footer-contact" data-contact-if="email phone" hidden>
+                <span data-contact-if="email" hidden><span data-contact="email"></span></span>
+                <span data-contact-if="phone" hidden><span data-contact="phone"></span></span>
+            </p>
+            <p class="footer-copy">&copy; 2027 James &amp; Akanksha</p>
         </div>
     </footer>
 
-    <!-- JavaScript -->
     <script src="script.js"></script>
 </body>
 </html>
